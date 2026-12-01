@@ -15,7 +15,6 @@
 [![Email](https://img.shields.io/badge/Email-Contact-4C1D95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shafimughal.p@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-shafimughalp--creator-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shafimughalp-creator)
 
-![Profile Views](https://komarev.com/ghpvc/?username=shafimughalp-creator&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/shafimughalp-creator?style=for-the-badge&color=4C1D95&labelColor=1a1a2e)
 ![Stars](https://img.shields.io/github/stars/shafimughalp-creator?style=for-the-badge&color=7C3AED&labelColor=1a1a2e)
 

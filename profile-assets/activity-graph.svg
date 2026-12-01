@@ -1,5 +1,28 @@
-Payment required
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Contribution Activity Graph">
+<title>Contribution Activity (last 27 weeks)</title>
+<rect x="0.5" y="0.5" width="899" height="249" rx="4.5" fill="#1a1b27" stroke="#30363d"/>
+<text x="45" y="20" fill="#70a5fd" font-size="14" font-family="Segoe UI,Ubuntu,sans-serif">Contribution Activity (last 27 weeks)</text>
+<line x1="45" y1="215.0" x2="880" y2="215.0" stroke="#30363d" stroke-width="1"/>
+<text x="37" y="219.0" fill="#8b949e" font-size="10" text-anchor="end" font-family="Segoe UI,Ubuntu,sans-serif">0</text>
+<line x1="45" y1="168.8" x2="880" y2="168.8" stroke="#30363d" stroke-width="1"/>
+<text x="37" y="172.8" fill="#8b949e" font-size="10" text-anchor="end" font-family="Segoe UI,Ubuntu,sans-serif">13</text>
+<line x1="45" y1="122.5" x2="880" y2="122.5" stroke="#30363d" stroke-width="1"/>
+<text x="37" y="126.5" fill="#8b949e" font-size="10" text-anchor="end" font-family="Segoe UI,Ubuntu,sans-serif">26</text>
+<line x1="45" y1="76.2" x2="880" y2="76.2" stroke="#30363d" stroke-width="1"/>
+<text x="37" y="80.2" fill="#8b949e" font-size="10" text-anchor="end" font-family="Segoe UI,Ubuntu,sans-serif">38</text>
+<line x1="45" y1="30.0" x2="880" y2="30.0" stroke="#30363d" stroke-width="1"/>
+<text x="37" y="34.0" fill="#8b949e" font-size="10" text-anchor="end" font-family="Segoe UI,Ubuntu,sans-serif">51</text>
 
-DEPLOYMENT_DISABLED
+<polygon points="45,215 45.0,215.0 77.1,215.0 109.2,167.8 141.3,62.6 173.5,153.3 205.6,171.5 237.7,178.7 269.8,182.4 301.9,178.7 334.0,186.0 366.2,193.2 398.3,207.7 430.4,215.0 462.5,215.0 494.6,157.0 526.7,135.2 558.8,30.0 591.0,182.4 623.1,120.7 655.2,167.8 687.3,193.2 719.4,164.2 751.5,193.2 783.7,171.5 815.8,142.5 847.9,167.8 880.0,215.0 880.0,215" fill="#7C3AED" fill-opacity="0.18"/>
+<polyline points="45.0,215.0 77.1,215.0 109.2,167.8 141.3,62.6 173.5,153.3 205.6,171.5 237.7,178.7 269.8,182.4 301.9,178.7 334.0,186.0 366.2,193.2 398.3,207.7 430.4,215.0 462.5,215.0 494.6,157.0 526.7,135.2 558.8,30.0 591.0,182.4 623.1,120.7 655.2,167.8 687.3,193.2 719.4,164.2 751.5,193.2 783.7,171.5 815.8,142.5 847.9,167.8 880.0,215.0" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="45.0" cy="215.0" r="3" fill="#A78BFA"><title>Week 1: 0 contributions</title></circle><circle cx="77.1" cy="215.0" r="3" fill="#A78BFA"><title>Week 2: 0 contributions</title></circle><circle cx="109.2" cy="167.8" r="3" fill="#A78BFA"><title>Week 3: 13 contributions</title></circle><circle cx="141.3" cy="62.6" r="3" fill="#A78BFA"><title>Week 4: 42 contributions</title></circle><circle cx="173.5" cy="153.3" r="3" fill="#A78BFA"><title>Week 5: 17 contributions</title></circle><circle cx="205.6" cy="171.5" r="3" fill="#A78BFA"><title>Week 6: 12 contributions</title></circle><circle cx="237.7" cy="178.7" r="3" fill="#A78BFA"><title>Week 7: 10 contributions</title></circle><circle cx="269.8" cy="182.4" r="3" fill="#A78BFA"><title>Week 8: 9 contributions</title></circle><circle cx="301.9" cy="178.7" r="3" fill="#A78BFA"><title>Week 9: 10 contributions</title></circle><circle cx="334.0" cy="186.0" r="3" fill="#A78BFA"><title>Week 10: 8 contributions</title></circle><circle cx="366.2" cy="193.2" r="3" fill="#A78BFA"><title>Week 11: 6 contributions</title></circle><circle cx="398.3" cy="207.7" r="3" fill="#A78BFA"><title>Week 12: 2 contributions</title></circle><circle cx="430.4" cy="215.0" r="3" fill="#A78BFA"><title>Week 13: 0 contributions</title></circle><circle cx="462.5" cy="215.0" r="3" fill="#A78BFA"><title>Week 14: 0 contributions</title></circle><circle cx="494.6" cy="157.0" r="3" fill="#A78BFA"><title>Week 15: 16 contributions</title></circle><circle cx="526.7" cy="135.2" r="3" fill="#A78BFA"><title>Week 16: 22 contributions</title></circle><circle cx="558.8" cy="30.0" r="3" fill="#A78BFA"><title>Week 17: 51 contributions</title></circle><circle cx="591.0" cy="182.4" r="3" fill="#A78BFA"><title>Week 18: 9 contributions</title></circle><circle cx="623.1" cy="120.7" r="3" fill="#A78BFA"><title>Week 19: 26 contributions</title></circle><circle cx="655.2" cy="167.8" r="3" fill="#A78BFA"><title>Week 20: 13 contributions</title></circle><circle cx="687.3" cy="193.2" r="3" fill="#A78BFA"><title>Week 21: 6 contributions</title></circle><circle cx="719.4" cy="164.2" r="3" fill="#A78BFA"><title>Week 22: 14 contributions</title></circle><circle cx="751.5" cy="193.2" r="3" fill="#A78BFA"><title>Week 23: 6 contributions</title></circle><circle cx="783.7" cy="171.5" r="3" fill="#A78BFA"><title>Week 24: 12 contributions</title></circle><circle cx="815.8" cy="142.5" r="3" fill="#A78BFA"><title>Week 25: 20 contributions</title></circle><circle cx="847.9" cy="167.8" r="3" fill="#A78BFA"><title>Week 26: 13 contributions</title></circle><circle cx="880.0" cy="215.0" r="3" fill="#A78BFA"><title>Week 27: 0 contributions</title></circle>
+<text x="45.0" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W1</text>
+<text x="173.5" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W5</text>
+<text x="301.9" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W9</text>
+<text x="430.4" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W13</text>
+<text x="558.8" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W17</text>
+<text x="687.3" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W21</text>
+<text x="815.8" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W25</text>
+<text x="880.0" y="240" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif">W27</text>
 
-iad1::ddw4d-1796129855581-979a76c9dd06
+</svg>

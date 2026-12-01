@@ -1,8 +1,8 @@
-name: Profile Stats
+﻿name: Profile Stats
 
-on:
+"on":
   schedule:
-    - cron: '0 0 * * *'   # once a day
+    - cron: "0 0 * * *"   # once a day
   workflow_dispatch:        # lets you click "Run workflow" manually
 
 permissions:
@@ -18,23 +18,65 @@ jobs:
         run: mkdir -p profile-assets
 
       - name: Fetch GitHub Stats card
-        run: curl -s "https://github-readme-stats.vercel.app/api?username=shafimughalp-creator&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=E9E4FF&border_color=4C1D95" -o profile-assets/github-stats.svg
+        run: |
+          set -euo pipefail
+          tmp="profile-assets/.github-stats.svg.tmp"
+          trap 'rm -f "$tmp"' EXIT
+          if curl -fsS "https://github-readme-stats.vercel.app/api?username=shafimughalp-creator&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=E9E4FF&border_color=4C1D95" -o "$tmp"; then
+            if grep -qi '<svg' "$tmp"; then
+              mv "$tmp" profile-assets/github-stats.svg
+              echo "Updated profile-assets/github-stats.svg"
+            else
+              echo "::warning::github-stats.svg download was not a valid SVG; keeping existing asset"
+              rm -f "$tmp"
+            fi
+          else
+            echo "::warning::Failed to download github-stats.svg; keeping existing asset"
+            rm -f "$tmp"
+          fi
+          trap - EXIT
 
       - name: Fetch Top Languages card
-        run: curl -s "https://github-readme-stats.vercel.app/api/top-langs/?username=shafimughalp-creator&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=E9E4FF&border_color=4C1D95" -o profile-assets/top-langs.svg
+        run: |
+          set -euo pipefail
+          tmp="profile-assets/.top-langs.svg.tmp"
+          trap 'rm -f "$tmp"' EXIT
+          if curl -fsS "https://github-readme-stats.vercel.app/api/top-langs/?username=shafimughalp-creator&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=E9E4FF&border_color=4C1D95" -o "$tmp"; then
+            if grep -qi '<svg' "$tmp"; then
+              mv "$tmp" profile-assets/top-langs.svg
+              echo "Updated profile-assets/top-langs.svg"
+            else
+              echo "::warning::top-langs.svg download was not a valid SVG; keeping existing asset"
+              rm -f "$tmp"
+            fi
+          else
+            echo "::warning::Failed to download top-langs.svg; keeping existing asset"
+            rm -f "$tmp"
+          fi
+          trap - EXIT
 
       - name: Fetch Streak Stats card
-        run: curl -s "https://streak-stats.demolab.com/?user=shafimughalp-creator&theme=tokyonight&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&border=4C1D95" -o profile-assets/streak-stats.svg
-
-      - name: Fetch Trophies
-        run: curl -s "https://github-profile-trophy.vercel.app/?username=shafimughalp-creator&theme=algolia&no-frame=true&column=7&margin-w=8&margin-h=8" -o profile-assets/trophies.svg
-
-      - name: Fetch Activity Graph
-        run: curl -s "https://github-readme-activity-graph.vercel.app/graph?username=shafimughalp-creator&theme=tokyo-night&area=true&hide_border=true" -o profile-assets/activity-graph.svg
+        run: |
+          set -euo pipefail
+          tmp="profile-assets/.streak-stats.svg.tmp"
+          trap 'rm -f "$tmp"' EXIT
+          if curl -fsS "https://streak-stats.demolab.com/?user=shafimughalp-creator&theme=tokyonight&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&border=4C1D95" -o "$tmp"; then
+            if grep -qi '<svg' "$tmp"; then
+              mv "$tmp" profile-assets/streak-stats.svg
+              echo "Updated profile-assets/streak-stats.svg"
+            else
+              echo "::warning::streak-stats.svg download was not a valid SVG; keeping existing asset"
+              rm -f "$tmp"
+            fi
+          else
+            echo "::warning::Failed to download streak-stats.svg; keeping existing asset"
+            rm -f "$tmp"
+          fi
+          trap - EXIT
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-assets
+          git add profile-assets/github-stats.svg profile-assets/top-langs.svg profile-assets/streak-stats.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update profile stats" && git push)
